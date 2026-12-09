@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" fill="none">
+  <!-- Monochrome solid black mark for light/dark inverted UI usage -->
+  <rect x="112" y="112" width="800" height="800" rx="160" stroke="#0F1012" stroke-width="48"/>
+  <g fill="#0F1012">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="
+      M264 344
+      H396
+      C454 344 492 380 492 440
+      V488
+      C492 548 454 584 396 584
+      H264
+      V344 Z
+      M322 396
+      V532
+      H390
+      C418 532 434 514 434 484
+      V444
+      C434 414 418 396 390 396
+      H322 Z
+    "/>
+    <path d="
+      M538 344
+      H608
+      L648 416
+      L688 344
+      H756
+      L686 462
+      L760 584
+      H690
+      L646 508
+      L602 584
+      H534
+      L608 462
+      L538 344 Z
+    "/>
+    <rect x="264" y="660" width="320" height="52"/>
+    <rect x="616" y="660" width="52" height="52"/>
+  </g>
+</svg>

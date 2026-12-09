@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <!-- Machined obsidian outer tile -->
+    <linearGradient id="tileBg" x1="128" y1="88" x2="896" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22252B"/>
+      <stop offset="52%" stop-color="#14161A"/>
+      <stop offset="100%" stop-color="#0B0C0E"/>
+    </linearGradient>
+
+    <!-- OpenIDEA-inspired warm rust / signal orange faceted prism -->
+    <linearGradient id="accentPrism" x1="140" y1="120" x2="884" y2="904" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A33"/>
+      <stop offset="48%" stop-color="#FF5412"/>
+      <stop offset="100%" stop-color="#C82E06"/>
+    </linearGradient>
+
+    <!-- Secondary deep ember diagonal facet -->
+    <linearGradient id="accentFacet" x1="884" y1="120" x2="460" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9A52" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E53E0C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Inner matte-black instrument plate -->
+    <linearGradient id="plateBg" x1="210" y1="210" x2="814" y2="814" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17191D"/>
+      <stop offset="100%" stop-color="#0B0C0E"/>
+    </linearGradient>
+
+    <!-- Subtle top rim bevel -->
+    <linearGradient id="rimStroke" x1="512" y1="88" x2="512" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <!-- Signal orange cursor bar -->
+    <linearGradient id="barGrad" x1="286" y1="704" x2="594" y2="704" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B24"/>
+      <stop offset="100%" stop-color="#E03B0B"/>
+    </linearGradient>
+
+    <!-- Drop shadow for inner plate -->
+    <filter id="plateShadow" x="150" y="160" width="724" height="724" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <!-- Outer squircle clip (macOS Dock safe zone: 848x848 centered) -->
+    <clipPath id="squircleClip">
+      <rect x="88" y="88" width="848" height="848" rx="190"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer squircle container -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="88" y="88" width="848" height="848" fill="url(#tileBg)"/>
+
+    <!-- OpenIDEA-inspired diagonal geometric orange accent field (perfect 45-deg symmetry) -->
+    <path d="M450 88 H936 V574 L574 936 H88 V450 Z" fill="url(#accentPrism)"/>
+    <path d="M510 88 H936 V514 L670 350 Z" fill="url(#accentFacet)"/>
+
+    <!-- Subtle structural diagonal cut lines -->
+    <path d="M88 450 L450 88" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="3"/>
+    <path d="M574 936 L936 574" stroke="#000000" stroke-opacity="0.3" stroke-width="3"/>
+
+    <!-- Inner dark instrument plate (JetBrains / OpenIDEA dark-core-on-accent-frame DNA) -->
+    <g filter="url(#plateShadow)">
+      <rect x="206" y="206" width="612" height="612" rx="44" fill="url(#plateBg)"/>
+      <rect x="208" y="208" width="608" height="608" rx="42" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4"/>
+    </g>
+
+    <!-- Industrial micro-grid inside inner plate -->
+    <g stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="2">
+      <line x1="360" y1="210" x2="360" y2="814"/>
+      <line x1="512" y1="210" x2="512" y2="814"/>
+      <line x1="664" y1="210" x2="664" y2="814"/>
+      <line x1="210" y1="360" x2="814" y2="360"/>
+      <line x1="210" y1="512" x2="814" y2="512"/>
+      <line x1="210" y1="664" x2="814" y2="664"/>
+    </g>
+
+    <!-- Technical corner registration marks -->
+    <g stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="4" stroke-linecap="square">
+      <path d="M242 264 V242 H264"/>
+      <path d="M760 242 H782 V264"/>
+      <path d="M242 760 V782 H264"/>
+      <path d="M760 782 H782 V760"/>
+    </g>
+
+    <!-- Top-right telemetry status square (3 stacked database layer bars) -->
+    <g transform="translate(652, 272)">
+      <rect x="0" y="0" width="84" height="14" fill="#FF5C1A"/>
+      <rect x="0" y="24" width="84" height="14" fill="#FFFFFF" fill-opacity="0.32"/>
+      <rect x="0" y="48" width="56" height="14" fill="#FFFFFF" fill-opacity="0.18"/>
+    </g>
+
+    <!-- Geometric Swiss-Brutalist "DB" monogram (pure vector paths for zero font dependency) -->
+    <g fill="#F4F5F7">
+      <!-- Letter D -->
+      <path fill-rule="evenodd" clip-rule="evenodd" d="
+        M286 382
+        H414
+        C468 382 504 416 504 472
+        V516
+        C504 572 468 606 414 606
+        H286
+        V382 Z
+        M340 430
+        V558
+        H408
+        C434 558 448 542 448 514
+        V474
+        C448 446 434 430 408 430
+        H340 Z
+      "/>
+
+      <!-- Letter X (bold architectural cross) -->
+      <path d="
+        M548 382
+        H612
+        L650 450
+        L688 382
+        H750
+        L684 492
+        L754 606
+        H690
+        L648 534
+        L606 606
+        H544
+        L614 492
+        L548 382 Z
+      "/>
+    </g>
+
+    <!-- Bold Signal Orange terminal/telemetry bar below monogram -->
+    <rect x="286" y="684" width="290" height="44" fill="url(#barGrad)"/>
+    <!-- Crisp trailing telemetry dot -->
+    <rect x="600" y="684" width="44" height="44" fill="#F4F5F7" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Crisp machined outer rim -->
+  <rect x="90" y="90" width="844" height="844" rx="188" stroke="url(#rimStroke)" stroke-width="4"/>
+</svg>
