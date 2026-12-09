@@ -430,18 +430,19 @@
   border-color: color-mix(in oklch, var(--foreground) 28%, var(--border));
 }
 
-/* Floating chip tabs inside the flat 40px strip (dbdelve-inspired):
- * 24px height, 6px radius, vertically centered, lifted panel/content tone
- * on active with no heavy box borders or loud accent stripes. Applies to
- * both separated and classic single-row horizontal strips. */
+/* Industrial Brutalist modular tab cells inside the 40px strip:
+ * sharp 90-degree geometry, crisp 1px structural framing, monospace buffer
+ * typography, and a 2px signal-orange active indicator bar. */
 .app-tab-bar:not(.vertical-tab-layout):not(.tab-wrap-mode) .app-tab-pill {
-  height: 24px;
-  min-height: 24px;
+  height: 28px;
+  min-height: 28px;
   border: 1px solid transparent;
-  border-radius: var(--dbx-radius-fixed-6, 6px);
-  padding-inline: 8px;
+  border-radius: var(--dbx-radius-default, 0px);
+  padding-inline: 10px;
   gap: 6px;
-  font-size: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.01em;
   line-height: 1;
   color: var(--muted-foreground);
   background-color: var(--app-tab-background, transparent);
@@ -449,16 +450,20 @@
 }
 
 .app-tab-bar:not(.vertical-tab-layout):not(.tab-wrap-mode) .app-tab-pill[data-active-tab="true"] {
-  border-color: transparent;
+  border-color: var(--dbx-hairline, var(--border));
   background-color: var(--app-tab-background, var(--dbx-chip-active, var(--dbx-content, var(--background))));
   color: var(--foreground);
-  font-weight: 500;
-  box-shadow: none !important;
+  font-weight: 600;
+  box-shadow: inset 0 2px 0 0 var(--primary) !important;
+}
+
+.app-tab-bar[data-placement="bottom"]:not(.vertical-tab-layout):not(.tab-wrap-mode) .app-tab-pill[data-active-tab="true"] {
+  box-shadow: inset 0 -2px 0 0 var(--primary) !important;
 }
 
 .app-tab-bar:not(.vertical-tab-layout):not(.tab-wrap-mode) .app-tab-pill[data-active-tab="false"]:hover {
-  border-color: transparent;
-  background-color: var(--app-tab-hover-background, var(--dbx-chip-hover, rgba(var(--dbx-foreground-rgb), 0.05)));
+  border-color: var(--dbx-hairline, var(--border));
+  background-color: var(--app-tab-hover-background, var(--dbx-chip-hover, rgba(var(--dbx-foreground-rgb), 0.06)));
   color: var(--foreground);
 }
 

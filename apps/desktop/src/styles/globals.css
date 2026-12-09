@@ -135,13 +135,13 @@
 .dbx-workspace-scrollbar::-webkit-scrollbar-thumb {
   background: var(--dbx-workspace-scrollbar-thumb);
   background-clip: padding-box;
-  border: var(--dbx-workspace-scrollbar-inset) solid transparent;
-  border-radius: 999px;
+  border: 2px solid transparent;
+  border-radius: 0;
 }
 
 .dbx-workspace-scrollbar::-webkit-scrollbar-thumb:hover,
 .dbx-workspace-scrollbar::-webkit-scrollbar-thumb:active {
-  background: var(--dbx-workspace-scrollbar-thumb-active);
+  background: var(--primary);
   border: 0 solid transparent;
 }
 
@@ -1397,111 +1397,111 @@ html.theme-claude.dark {
 
 @supports (color: oklch(1 0 0)) {
   :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.26 0.004 260);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.26 0.004 260);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.26 0.004 260);
-    --primary: oklch(0.26 0.004 260);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.975 0.002 260);
-    --secondary-foreground: oklch(0.26 0.004 260);
-    --muted: oklch(0.975 0.002 260);
+    --background: oklch(0.974 0.005 90);
+    --foreground: oklch(0.155 0.004 260);
+    --card: oklch(0.99 0.003 90);
+    --card-foreground: oklch(0.155 0.004 260);
+    --popover: oklch(0.99 0.003 90);
+    --popover-foreground: oklch(0.155 0.004 260);
+    --primary: oklch(0.575 0.205 34);
+    --primary-foreground: oklch(0.99 0.003 90);
+    --secondary: oklch(0.94 0.006 90);
+    --secondary-foreground: oklch(0.155 0.004 260);
+    --muted: oklch(0.94 0.006 90);
     --muted-foreground: oklch(0.45 0.006 260);
-    --accent: oklch(0.938 0.003 260);
-    --accent-foreground: oklch(0.26 0.004 260);
-    --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0 0 0 / 9%);
-    --input: oklch(0 0 0 / 13%);
-    --ring: oklch(0.58 0.006 260);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.958 0.002 260);
-    --sidebar-foreground: oklch(0.26 0.004 260);
-    --sidebar-primary: oklch(0.26 0.004 260);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.938 0.003 260);
-    --sidebar-accent-foreground: oklch(0.26 0.004 260);
+    --accent: oklch(0.905 0.007 90);
+    --accent-foreground: oklch(0.155 0.004 260);
+    --destructive: oklch(0.53 0.21 25);
+    --border: oklch(0.155 0.004 260 / 22%);
+    --input: oklch(0.155 0.004 260 / 34%);
+    --ring: oklch(0.575 0.205 34);
+    --chart-1: oklch(0.575 0.205 34);
+    --chart-2: oklch(0.155 0.004 260);
+    --chart-3: oklch(0.45 0.006 260);
+    --chart-4: oklch(0.64 0.006 260);
+    --chart-5: oklch(0.82 0.006 90);
+    --sidebar: oklch(0.94 0.006 90);
+    --sidebar-foreground: oklch(0.155 0.004 260);
+    --sidebar-primary: oklch(0.575 0.205 34);
+    --sidebar-primary-foreground: oklch(0.99 0.003 90);
+    --sidebar-accent: oklch(0.905 0.007 90);
+    --sidebar-accent-foreground: oklch(0.155 0.004 260);
     --sidebar-border: var(--border);
-    --sidebar-ring: oklch(0.58 0.006 260);
-    --success: oklch(0.62 0.17 150);
-    --success-foreground: oklch(0.97 0.02 150);
-    --success-bg: color-mix(in oklch, var(--success) 12%, transparent);
-    --warning: oklch(0.7 0.15 70);
+    --sidebar-ring: oklch(0.575 0.205 34);
+    --success: oklch(0.56 0.16 150);
+    --success-foreground: oklch(0.98 0.01 150);
+    --success-bg: color-mix(in oklch, var(--success) 14%, transparent);
+    --warning: oklch(0.64 0.16 65);
     --warning-foreground: oklch(0.98 0.02 85);
-    --warning-bg: color-mix(in oklch, var(--warning) 14%, transparent);
-    --info: oklch(0.55 0.18 250);
-    --info-foreground: oklch(0.97 0.02 250);
-    --info-bg: color-mix(in oklch, var(--info) 12%, transparent);
-    --dbx-chrome: oklch(0.958 0.002 260);
-    --dbx-chrome-muted: oklch(0.942 0.002 260);
-    --dbx-panel: oklch(0.975 0.002 260);
-    --dbx-content: oklch(1 0 0);
+    --warning-bg: color-mix(in oklch, var(--warning) 16%, transparent);
+    --info: oklch(0.52 0.18 255);
+    --info-foreground: oklch(0.98 0.01 255);
+    --info-bg: color-mix(in oklch, var(--info) 14%, transparent);
+    --dbx-chrome: oklch(0.94 0.006 90);
+    --dbx-chrome-muted: oklch(0.912 0.007 90);
+    --dbx-panel: oklch(0.958 0.005 90);
+    --dbx-content: oklch(0.974 0.005 90);
     --dbx-editor-toolbar: var(--dbx-panel);
     --dbx-gutter: var(--dbx-chrome);
     --dbx-sidebar-header: var(--dbx-chrome);
-    --dbx-chip-hover: oklch(0 0 0 / 4%);
-    --dbx-element-hover: oklch(0 0 0 / 4%);
-    --dbx-element-active: oklch(0 0 0 / 8%);
-    --dbx-ink-faint: oklch(0.58 0.006 260);
+    --dbx-chip-hover: oklch(0.155 0.004 260 / 6%);
+    --dbx-element-hover: oklch(0.155 0.004 260 / 7%);
+    --dbx-element-active: oklch(0.155 0.004 260 / 13%);
+    --dbx-ink-faint: oklch(0.54 0.006 260);
   }
 
   .dark {
-    --background: oklch(0.278 0.004 260);
-    --foreground: oklch(0.93 0.004 260);
-    --card: oklch(0.295 0.004 260);
-    --card-foreground: oklch(0.93 0.004 260);
-    --popover: oklch(0.308 0.004 260);
-    --popover-foreground: oklch(0.94 0.004 260);
-    --primary: oklch(0.93 0.004 260);
-    --primary-foreground: oklch(0.232 0.004 260);
-    --secondary: oklch(0.262 0.004 260);
-    --secondary-foreground: oklch(0.93 0.004 260);
-    --muted: oklch(0.262 0.004 260);
-    --muted-foreground: oklch(0.76 0.005 260);
-    --accent: oklch(0.328 0.004 260);
-    --accent-foreground: oklch(0.94 0.004 260);
-    --destructive: oklch(0.68 0.19 24);
-    --border: oklch(1 0 0 / 9%);
-    --input: oklch(1 0 0 / 13%);
-    --ring: oklch(0.62 0.006 260);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.232 0.004 260);
-    --sidebar-foreground: oklch(0.9 0.004 260);
-    --sidebar-primary: oklch(0.93 0.004 260);
-    --sidebar-primary-foreground: oklch(0.232 0.004 260);
-    --sidebar-accent: oklch(0.328 0.004 260);
-    --sidebar-accent-foreground: oklch(0.94 0.004 260);
+    --background: oklch(0.155 0.004 260);
+    --foreground: oklch(0.945 0.004 260);
+    --card: oklch(0.188 0.005 260);
+    --card-foreground: oklch(0.945 0.004 260);
+    --popover: oklch(0.208 0.006 260);
+    --popover-foreground: oklch(0.96 0.004 260);
+    --primary: oklch(0.68 0.21 38);
+    --primary-foreground: oklch(0.155 0.004 260);
+    --secondary: oklch(0.215 0.006 260);
+    --secondary-foreground: oklch(0.945 0.004 260);
+    --muted: oklch(0.215 0.006 260);
+    --muted-foreground: oklch(0.69 0.008 260);
+    --accent: oklch(0.27 0.007 260);
+    --accent-foreground: oklch(0.96 0.004 260);
+    --destructive: oklch(0.65 0.22 25);
+    --border: oklch(1 0 0 / 16%);
+    --input: oklch(1 0 0 / 26%);
+    --ring: oklch(0.68 0.21 38);
+    --chart-1: oklch(0.68 0.21 38);
+    --chart-2: oklch(0.945 0.004 260);
+    --chart-3: oklch(0.69 0.008 260);
+    --chart-4: oklch(0.48 0.008 260);
+    --chart-5: oklch(0.32 0.006 260);
+    --sidebar: oklch(0.182 0.005 260);
+    --sidebar-foreground: oklch(0.92 0.004 260);
+    --sidebar-primary: oklch(0.68 0.21 38);
+    --sidebar-primary-foreground: oklch(0.155 0.004 260);
+    --sidebar-accent: oklch(0.27 0.007 260);
+    --sidebar-accent-foreground: oklch(0.96 0.004 260);
     --sidebar-border: var(--border);
-    --sidebar-ring: oklch(0.62 0.006 260);
-    --success: oklch(0.74 0.15 150);
-    --success-foreground: oklch(0.2 0.03 150);
+    --sidebar-ring: oklch(0.68 0.21 38);
+    --success: oklch(0.76 0.17 150);
+    --success-foreground: oklch(0.18 0.03 150);
     --success-bg: color-mix(in oklch, var(--success) 16%, transparent);
-    --warning: oklch(0.82 0.15 85);
-    --warning-foreground: oklch(0.28 0.05 85);
+    --warning: oklch(0.82 0.16 85);
+    --warning-foreground: oklch(0.24 0.05 85);
     --warning-bg: color-mix(in oklch, var(--warning) 16%, transparent);
-    --info: oklch(0.72 0.14 250);
-    --info-foreground: oklch(0.22 0.04 250);
+    --info: oklch(0.72 0.15 250);
+    --info-foreground: oklch(0.2 0.04 250);
     --info-bg: color-mix(in oklch, var(--info) 16%, transparent);
-    --dbx-chrome: oklch(0.232 0.004 260);
-    --dbx-chrome-muted: oklch(0.252 0.004 260);
-    --dbx-panel: oklch(0.262 0.004 260);
-    --dbx-content: oklch(0.278 0.004 260);
+    --dbx-chrome: oklch(0.182 0.005 260);
+    --dbx-chrome-muted: oklch(0.212 0.006 260);
+    --dbx-panel: oklch(0.198 0.005 260);
+    --dbx-content: oklch(0.155 0.004 260);
     --dbx-editor-toolbar: var(--dbx-panel);
     --dbx-gutter: var(--dbx-chrome);
     --dbx-sidebar-header: var(--dbx-chrome);
-    --dbx-chip-hover: oklch(1 0 0 / 5%);
-    --dbx-element-hover: oklch(1 0 0 / 5%);
-    --dbx-element-active: oklch(1 0 0 / 9%);
-    --dbx-ink-faint: oklch(0.62 0.006 260);
+    --dbx-chip-hover: oklch(1 0 0 / 6%);
+    --dbx-element-hover: oklch(1 0 0 / 7%);
+    --dbx-element-active: oklch(1 0 0 / 13%);
+    --dbx-ink-faint: oklch(0.58 0.008 260);
   }
 
   html.theme-soft {
@@ -2859,33 +2859,6 @@ body.dbx-is-resizing .cm-scroller,
   padding: 0;
   background: var(--dbx-chrome);
 }
-/* With the pinned sidebar collapsed the editor surface reaches both window
- * edges. Hairlines on either side keep it reading as a framed panel instead of
- * an unbounded canvas, matching the sidebar's own border when it is open. */
-.app-workbench--sidebar-collapsed {
-  position: relative;
-}
-.app-workbench--sidebar-collapsed::before,
-.app-workbench--sidebar-collapsed::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  background: var(--dbx-hairline, var(--border));
-  pointer-events: none;
-  z-index: 10;
-}
-.app-workbench--sidebar-collapsed::before {
-  left: 0;
-}
-.app-workbench--sidebar-collapsed::after {
-  right: 0;
-}
-html.dark .app-workbench--sidebar-collapsed::before,
-html.dark .app-workbench--sidebar-collapsed::after {
-  background: color-mix(in srgb, var(--foreground) 14%, var(--background));
-}
 .dark .app-panel-gutter {
   background: var(--dbx-chrome);
 }
@@ -2923,22 +2896,24 @@ html.dark .app-workbench--sidebar-collapsed::after {
   height: 32px;
   min-height: 32px;
   width: 100%;
-  padding: 0 12px;
+  padding: 0 10px;
   border-top: 1px solid var(--dbx-hairline, var(--border));
   background: var(--dbx-status-bar, var(--dbx-chrome));
   color: var(--muted-foreground);
-  font-size: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.03em;
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
 .app-status-bar button,
 .app-status-bar [data-status-action] {
   height: 24px;
-  border-radius: var(--dbx-radius-fixed-6, 6px);
+  border-radius: var(--dbx-radius-default, 0px);
   color: var(--muted-foreground);
   transition:
-    background-color 120ms ease,
-    color 120ms ease;
+    background-color 100ms ease,
+    color 100ms ease;
 }
 .app-status-bar button:hover,
 .app-status-bar [data-status-action]:hover {
@@ -3012,26 +2987,25 @@ html.theme-vscode .app-tab-scroll.wrap-mode .app-tab-pill[data-active-tab="false
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 3px;
-  height: 3px;
-  border-radius: 999px;
+  width: 2px;
+  height: 18px;
+  border-radius: 0;
   background: currentColor;
-  box-shadow:
-    0 5px 0 currentColor,
-    0 10px 0 currentColor;
   color: var(--muted-foreground);
   content: "";
-  opacity: 0.75;
+  opacity: 0.55;
   pointer-events: none;
   transform: translate(-50%, -50%);
   transition:
-    color 140ms ease,
-    opacity 140ms ease;
+    color 120ms ease,
+    opacity 120ms ease,
+    height 120ms ease;
 }
 .panel-resize-handle:hover::before,
 .panel-resize-handle:focus-visible::before,
 .panel-resize-handle:active::before {
-  color: var(--ring);
+  color: var(--primary);
+  height: 28px;
   opacity: 1;
 }
 body.dbx-is-resizing .panel-resize-handle::before {
@@ -3068,8 +3042,9 @@ body.dbx-is-resizing .panel-resize-handle::before {
 .cn-menu-translucent {
   background-color: var(--popover) !important;
   color: var(--popover-foreground) !important;
-  border: 1px solid var(--dbx-hairline, var(--border)) !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12) !important;
+  border: 1px solid var(--input, var(--border)) !important;
+  border-radius: var(--dbx-radius-md) !important;
+  box-shadow: var(--dbx-hard-shadow, 3px 3px 0 0 rgb(15 16 18 / 0.16)) !important;
   --tw-ring-color: transparent !important;
   --tw-ring-shadow: 0 0 transparent !important;
   --tw-shadow: 0 0 transparent !important;
@@ -3083,8 +3058,8 @@ body.dbx-is-resizing .panel-resize-handle::before {
 .dark .cn-menu-translucent {
   background-color: var(--popover) !important;
   color: var(--popover-foreground) !important;
-  border-color: var(--dbx-hairline, var(--border)) !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42) !important;
+  border-color: var(--input, var(--border)) !important;
+  box-shadow: var(--dbx-hard-shadow, 3px 3px 0 0 rgb(0 0 0 / 0.65)) !important;
 }
 
 /* A few compound pickers render their own separate surface cards. */
@@ -3322,6 +3297,27 @@ html.dark .dbx-panel {
 .app-panel-gutter .app-sidebar-panel,
 html.dark .app-panel-gutter .app-sidebar-panel {
   border-right: 1px solid var(--dbx-hairline, var(--border));
+}
+
+/* Industrial Brutalist modal & floating surface framing */
+[data-slot="dialog-content"] {
+  border-color: var(--input, var(--border));
+  box-shadow: var(--dbx-hard-shadow-strong, 4px 4px 0 0 rgb(15 16 18 / 0.24));
+}
+
+[data-slot="popover-content"],
+[data-slot="tooltip-content"] {
+  border-radius: var(--dbx-radius-md);
+}
+
+.app-toolbar .toolbar-action-button--active {
+  box-shadow: inset 0 -2px 0 0 var(--primary);
+}
+
+.app-sidebar-toolbar {
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .app-panel-gutter > [data-editor-content] ~ .dbx-panel,

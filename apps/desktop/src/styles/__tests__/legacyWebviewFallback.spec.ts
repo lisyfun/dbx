@@ -227,7 +227,7 @@ describe("legacy WebView CSS fallbacks", () => {
   });
 
   it("keeps primary alpha utilities readable in legacy WebViews", () => {
-    expect(globalsCss).toContain("--dbx-primary-rgb: 36, 37, 39;");
+    expect(globalsCss).toContain("--dbx-primary-rgb: 217, 61, 17;");
     expect(globalsCss).toContain("--dbx-primary-rgb: 46, 95, 166;");
     expect(globalsCss).toContain(".bg-primary\\/10");
     expect(globalsCss).toContain("background-color: rgba(var(--dbx-primary-rgb), 0.1) !important;");
@@ -288,7 +288,7 @@ describe("legacy WebView CSS fallbacks", () => {
     // text-warning) rendered as a solid amber pill with invisible text on
     // macOS 12 WebKit; the destructive alert badges degrade the same way.
     expect(editorSettingsDialogSource).toContain("border-warning/30 bg-warning/10");
-    expect(globalsCss).toContain("--dbx-warning-rgb: 217, 119, 6;");
+    expect(globalsCss).toContain("--dbx-warning-rgb: 194, 106, 8;");
     expect(globalsCss).toContain("html.dbx-legacy-webview .bg-warning\\/10");
     expect(globalsCss).toContain("background-color: rgba(var(--dbx-warning-rgb), 0.1) !important;");
     expect(globalsCss).toContain("background-color: rgba(var(--dbx-warning-rgb), 0.05) !important;");

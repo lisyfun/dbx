@@ -59,7 +59,6 @@ import AppToolbar from "../AppToolbar.vue";
 const defaultToolbarProps = {
   isDark: false,
   themeMode: "light" as const,
-  showSidebarExpand: false,
   showAiPanel: false,
   activeAiRunCount: 0,
   awaitingAiRunCount: 0,

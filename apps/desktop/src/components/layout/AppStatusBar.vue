@@ -72,50 +72,50 @@ const sidebarToggleLabel = computed(() => (props.sidebarOpen ? t("sidebar.collap
 </script>
 
 <template>
-  <footer data-app-status-bar class="app-status-bar h-8 shrink-0 w-full flex items-center justify-between gap-2 border-t border-border px-3 text-xs leading-none text-muted-foreground select-none">
+  <footer data-app-status-bar class="app-status-bar h-8 shrink-0 w-full flex items-center justify-between gap-2 border-t border-border px-2.5 font-mono text-[11px] leading-none text-muted-foreground select-none">
     <div data-status-bar-left class="flex min-w-0 items-center gap-2">
       <LightTooltip :text="sidebarToggleLabel" side="top" :delay="0" :close-delay="0" nowrap>
-        <Button variant="ghost" size="icon" data-status-bar-sidebar-toggle class="h-6 w-6 shrink-0 rounded-[6px] text-muted-foreground hover:text-foreground" :aria-label="sidebarToggleLabel" :aria-pressed="sidebarOpen" @click="emit('toggle-sidebar')">
+        <Button variant="ghost" size="icon" data-status-bar-sidebar-toggle class="h-6 w-6 shrink-0 rounded-none border border-transparent hover:border-border text-muted-foreground hover:text-foreground" :aria-label="sidebarToggleLabel" :aria-pressed="sidebarOpen" @click="emit('toggle-sidebar')">
           <PanelLeft class="h-3.5 w-3.5" />
         </Button>
       </LightTooltip>
 
-      <span class="h-3.5 w-px shrink-0 bg-border/80" aria-hidden="true" />
+      <span class="h-4 w-px shrink-0 bg-border" aria-hidden="true" />
 
-      <div class="flex min-w-0 items-center gap-1.5" :title="activeWindowConnection?.name || undefined">
-        <span data-status-bar-connection-dot :data-status="connectionStatus" class="h-1.5 w-1.5 shrink-0 rounded-full transition-colors" :class="statusDotClass" aria-hidden="true" />
+      <div class="flex min-w-0 items-center gap-2" :title="activeWindowConnection?.name || undefined">
+        <span data-status-bar-connection-dot :data-status="connectionStatus" class="h-2 w-2 shrink-0 rounded-none transition-colors" :class="statusDotClass" aria-hidden="true" />
         <template v-if="activeWindowConnection">
-          <span data-status-bar-connection-name class="max-w-[200px] truncate font-medium text-foreground/90">
+          <span data-status-bar-connection-name class="max-w-[200px] truncate font-semibold uppercase tracking-wide text-foreground">
             {{ activeWindowConnection.name }}
           </span>
           <template v-if="activeConnectionEndpoint">
-            <span class="shrink-0 text-muted-foreground/50" aria-hidden="true">·</span>
+            <span class="shrink-0 text-muted-foreground/60" aria-hidden="true">//</span>
             <span data-status-bar-connection-endpoint class="min-w-0 truncate font-mono tabular-nums text-muted-foreground">
               {{ activeConnectionEndpoint }}
             </span>
           </template>
           <template v-if="activeDatabaseContext">
-            <span class="shrink-0 text-muted-foreground/50" aria-hidden="true">/</span>
-            <span data-status-bar-database class="max-w-[180px] truncate font-mono text-muted-foreground">
+            <span class="shrink-0 text-muted-foreground/60" aria-hidden="true">/</span>
+            <span data-status-bar-database class="max-w-[180px] truncate font-mono text-foreground/80">
               {{ activeDatabaseContext }}
             </span>
           </template>
         </template>
-        <span v-else data-status-bar-idle class="truncate text-muted-foreground/70">
+        <span v-else data-status-bar-idle class="truncate uppercase tracking-wider text-muted-foreground/75">
           {{ t("sidebar.noConnections") }}
         </span>
       </div>
     </div>
 
     <div data-status-bar-right class="flex shrink-0 items-center gap-2 tabular-nums">
-      <span v-if="activeDbTypeLabel" data-status-bar-db-type class="text-[11px] font-medium tracking-wide text-muted-foreground/80">
+      <span v-if="activeDbTypeLabel" data-status-bar-db-type class="border border-border bg-background/70 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-foreground">
         {{ activeDbTypeLabel }}
       </span>
-      <span v-if="connectedCount > 0" data-status-bar-connected-count class="inline-flex items-center gap-1 text-[11px] text-muted-foreground/80">
-        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500/80" aria-hidden="true" />
+      <span v-if="connectedCount > 0" data-status-bar-connected-count class="inline-flex items-center gap-1.5 border border-border bg-background/50 px-1.5 py-0.5 text-[10px] font-medium text-foreground/85">
+        <span class="h-1.5 w-1.5 rounded-none bg-emerald-500" aria-hidden="true" />
         <span>{{ connectedCount }}</span>
       </span>
-      <span v-if="appVersion" data-status-bar-version class="text-[11px] text-muted-foreground/60"> v{{ appVersion }} </span>
+      <span v-if="appVersion" data-status-bar-version class="text-[10px] tracking-wider text-muted-foreground/75">v{{ appVersion }}</span>
     </div>
   </footer>
 </template>

@@ -275,7 +275,6 @@ describe("always-on-top button visibility", () => {
 
     const { host, unmount } = mount(AppToolbar, {
       ...toolbarProps,
-      showSidebarExpand: true,
       canNewQuery: true,
     });
     await settled();
@@ -283,7 +282,6 @@ describe("always-on-top button visibility", () => {
 
     const tooltips = [...host.querySelectorAll(".app-toolbar span")].map((el) => el.textContent?.trim() ?? "");
     expect(tooltips.some((text) => text.includes("toolbar.newQuery (") && text.includes("N)"))).toBe(true);
-    expect(tooltips.some((text) => text.includes("sidebar.expand (") && text.includes("B)"))).toBe(true);
     expect(tooltips.some((text) => text.includes("settings.title (") && text.includes(","))).toBe(true);
     expect(tooltips.some((text) => text.includes("AI (") && text.includes("I)"))).toBe(true);
 
