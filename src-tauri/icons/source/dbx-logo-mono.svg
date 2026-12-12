@@ -1,39 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" fill="none">
-  <!-- Monochrome solid black mark for light/dark inverted UI usage -->
   <rect x="112" y="112" width="800" height="800" rx="160" stroke="#0F1012" stroke-width="48"/>
   <g fill="#0F1012">
     <path fill-rule="evenodd" clip-rule="evenodd" d="
-      M264 344
-      H396
-      C454 344 492 380 492 440
-      V488
-      C492 548 454 584 396 584
-      H264
-      V344 Z
-      M322 396
-      V532
-      H390
-      C418 532 434 514 434 484
+      M244 332
+      H388
+      C452 332 492 374 492 440
+      V492
+      C492 558 452 600 388 600
+      H244
+      V332 Z
+      M306 388
+      V544
+      H382
+      C414 544 430 524 430 488
       V444
-      C434 414 418 396 390 396
-      H322 Z
+      C430 408 414 388 382 388
+      H306 Z
     "/>
-    <path d="
-      M538 344
-      H608
-      L648 416
-      L688 344
-      H756
-      L686 462
-      L760 584
-      H690
-      L646 508
-      L602 584
-      H534
-      L608 462
-      L538 344 Z
+    <path fill-rule="evenodd" clip-rule="evenodd" d="
+      M536 332
+      H678
+      C732 332 768 358 768 404
+      C768 434 750 455 722 463
+      C758 472 780 496 780 530
+      C780 576 742 600 684 600
+      H536
+      V332 Z
+      M598 384
+      V442
+      H670
+      C694 442 708 431 708 413
+      C708 395 694 384 670 384
+      H598 Z
+      M598 488
+      V548
+      H676
+      C702 548 716 536 716 518
+      C716 500 702 488 676 488
+      H598 Z
     "/>
-    <rect x="264" y="660" width="320" height="52"/>
-    <rect x="616" y="660" width="52" height="52"/>
+    <rect x="244" y="684" width="272" height="46"/>
   </g>
 </svg>
