@@ -230,7 +230,7 @@ defineExpose({ focusSearch, locateTabInSidebar, disconnectAllActiveConnections, 
 </script>
 
 <template>
-  <div data-app-sidebar class="app-sidebar-panel h-full shrink-0 relative select-none" :class="classicLayout ? '' : 'dbx-panel'" :style="{ width: sidebarWidth + 'px' }" @keydown="onSidebarKeydown">
+  <div data-app-sidebar class="app-sidebar-panel h-full shrink-0 relative select-none max-w-full" :class="classicLayout ? '' : 'dbx-panel'" :style="{ width: sidebarWidth + 'px' }" @keydown="onSidebarKeydown">
     <div class="h-full flex flex-col overflow-hidden rounded-[inherit]">
       <div class="app-sidebar-toolbar flex h-[40px] shrink-0 items-center gap-0.5 px-3 text-xs font-medium text-muted-foreground border-b">
         <span v-if="showConnectionMultiSelectToolbar" class="flex min-w-0 self-stretch items-center" data-tauri-drag-region>
